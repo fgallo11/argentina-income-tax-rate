@@ -424,10 +424,17 @@ medida de control queda 1,1 puntos por encima de la versión A si el 1% declara 
 
 La medida de control sólo registra el ingreso que se declara al fisco, y hay evidencia de que la
 cima declara menos de lo que gana. En el sinceramiento fiscal de 2016 (Ley 27.260) se exteriorizaron
-US$116.800 millones en bienes que no estaban declarados, el 80% en el exterior. En Noruega, Suecia y
+US$116.800 millones en bienes que no estaban declarados, el 80% en el exterior. Con los datos de
+AFIP, Londoño-Vélez y Tortarolo (2025) muestran que lo exteriorizado se concentró en la cima: el 0,1%
+de mayores ingresos de 2015 más que duplicó el patrimonio que declaraba, y el 0,1% de mayor patrimonio
+explica casi dos tercios del aumento de 2016, contra una suba de 13% por debajo del 1%. Después del
+blanqueo, la renta del capital que declara el 0,1% de mayores ingresos pasó del 5% de su ingreso
+(2015) al 15% (2017) y a más del 20% cinco años más tarde. En Noruega, Suecia y
 Dinamarca, con listas filtradas de bancos offshore, el 0,01% más rico evadía alrededor de un cuarto
 de sus impuestos, contra un 3% del promedio de la población (Alstadsæter, Johannesen y Zucman, 2019).
-No hay una estimación de cuánto ingreso no declara el 1% en Argentina.
+No hay una estimación de cuánto ingreso no declara el 1% en Argentina. El trabajo de Londoño-Vélez y
+Tortarolo mide patrimonio, no ingreso, y es una foto de antes de 2016: muestra cuánto faltaba
+declarar entonces, no cuánto falta hoy, después de un blanqueo que mejoró lo que declara la cima.
 
 Por eso la medida de control se informa siempre con tres escenarios: que el 1% no declare el 5%, el
 10% o el 25% de su **ingreso no salarial**. Es el ingreso que se puede ocultar. Del sueldo de un

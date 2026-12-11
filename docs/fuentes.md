@@ -34,6 +34,7 @@ combinan, en los [diagramas](diagramas.md); el método completo, en la [metodolo
 | [De Rosa, Flores y Morgan](#de-rosa-flores-y-morgan-2024) | World Development | Comparar; multiplicador de rentas | Comparación y variante |
 | [Alstadsæter, Johannesen y Zucman](#alstadsæter-johannesen-y-zucman-2019) | American Economic Review | Escenario de ingreso no declarado del 1% | Control del 1% |
 | [Sinceramiento fiscal 2016](#sinceramiento-fiscal-2016-ley-27260) | AFIP | Evidencia de bienes no declarados | Sólo texto |
+| [Londoño-Vélez y Tortarolo](#londoño-vélez-y-tortarolo-2025) | EU Tax Observatory | Evidencia de patrimonio no declarado en la cima | Sólo texto |
 | [Revenue Statistics (OCDE)](#revenue-statistics-in-latin-america-and-the-caribbean-ocde) | OCDE, CEPAL, CIAT, BID | Entender la comparación con el ITO | Comparación |
 | [Estudios previos](#estudios-previos-de-incidencia-en-argentina) | CEPAL, CEQ y otros | Comparar | Comparación |
 
@@ -344,6 +345,24 @@ README.
   Chequeado).
 - **Cómo se usó.** Sólo en el texto del informe (sección 4), como evidencia de que la cima declaraba
   menos patrimonio, y por lo tanto menos renta, de la que tenía.
+
+### Londoño-Vélez y Tortarolo (2025)
+
+- **Qué es.** *Revealing 21% of GDP in Hidden Assets: Evidence from Argentina*, documento de trabajo
+  (EU Tax Observatory, versión del 31/07/2025). Estudia el blanqueo de 2016 con declaraciones
+  juradas de AFIP de patrimonio e ingreso. PDF:
+  https://dtortarolo.github.io/WebPage/LondonoTortarolo_ArgentinaAmnesty_v6.pdf
+- **Qué aporta.** Lo exteriorizado (21% del PBI, más del 80% en el exterior) se concentró en la
+  cima. El 0,1% de mayor patrimonio más que duplicó lo que declaraba en 2016 y explica casi dos
+  tercios del aumento, contra una suba de 13% por debajo del 1%. Con el ranking de ingresos de 2015
+  fijo, el patrimonio declarado del 0,1% de mayores ingresos también más que se duplicó. En ese
+  grupo, la renta del capital pasó del 5% del ingreso en 2015 al 15% en 2017 y a más del 20% cinco
+  años después, y la Ganancias que paga subió 60% entre 2015 y 2021. Antes de las reformas, los
+  activos de argentinos en el exterior equivalían al 36,5% del PBI (dato de Alstadsæter, Johannesen
+  y Zucman, 2018).
+- **Cómo se usó.** Sólo en el texto del informe (sección 4), como evidencia argentina de que la
+  cima declaraba bastante menos de lo que tenía. No fija ningún escenario: mide patrimonio y no
+  ingreso, y describe la situación previa a 2016.
 
 ### Revenue Statistics in Latin America and the Caribbean (OCDE)
 
