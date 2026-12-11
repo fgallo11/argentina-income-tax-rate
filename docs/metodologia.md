@@ -414,7 +414,9 @@ Componentes (2025, % del ingreso):
 no salarial (todo lo que no es sueldo: el 85% de lo que declara; el sueldo de un empleado lo
 informa también el empleador). Ese ingreso se suma al denominador sin impuesto: 21,8%, 20,8% y
 17,8% en 2025. El 25% es del orden de lo que Alstadsæter, Johannesen y Zucman (2019) encuentran
-para el 0,01% más rico, y funciona como techo para el 1%.
+para el 0,01% más rico, y funciona como escenario alto para el 1%. El 5% y el 10% probablemente
+quedan cortos: antes del blanqueo de 2016, el 0,1% de mayores ingresos declaraba menos de la mitad
+del patrimonio que declaró después (Londoño-Vélez y Tortarolo, 2025).
 
 **Desde 2012.** Antes, pocos empleados descontaban sus aportes en la declaración jurada (dentro del
 1%, entre el 3% y el 25% de quienes declaraban 4ta categoría, contra 39% a 61% desde 2012).

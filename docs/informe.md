@@ -441,9 +441,14 @@ Por eso la medida de control se informa siempre con tres escenarios: que el 1% n
 empleado informan otros: el empleador lo declara todos los meses y retiene Ganancias y aportes antes
 de pagarlo, y para ocultarlo haría falta que el empleador también lo oculte. Los alquileres, los
 intereses, los dividendos, las ganancias de un negocio o los honorarios dependen en gran parte de
-lo que declara el propio contribuyente. Los dos primeros escenarios son moderados. El tercero está
-en el orden de lo que Alstadsæter, Johannesen y Zucman encuentran para el 0,01% más rico, y funciona
-como techo para el 1%.
+lo que declara el propio contribuyente. Los dos primeros escenarios son moderados y probablemente
+quedan cortos: antes del blanqueo de 2016, el 0,1% de mayores ingresos declaraba menos de la mitad
+del patrimonio que declaró después (Londoño-Vélez y Tortarolo, 2025), y lo que se declara en Bienes
+Personales como bienes en el exterior es alrededor del 5% de lo que el INDEC estima que hay afuera.
+El tercero está en el orden de lo que Alstadsæter, Johannesen y Zucman encuentran para el 0,01% más
+rico, y funciona como escenario alto para el 1%, que incluye a muchos contribuyentes con menos
+patrimonio en el exterior que esa punta. En 2025 el resultado no depende del escenario: aun
+declarando todo su ingreso, el 1% paga menos que el promedio.
 
 ![Figura 10](../outputs/figures/informe/f10_control_1pct.png)
 

@@ -336,7 +336,7 @@ README.
 - **Qué aporta.** El 0,01% más rico evade alrededor de un cuarto de sus impuestos, contra un 3% del
   promedio; las auditorías al azar detectan menos de 5% de esa evasión.
 - **Cómo se usó.** El escenario de 25% de ingreso no salarial no declarado de la medida de control
-  del 1% (`scripts/10_top1.py`), como techo: es un dato del 0,01% y de otros países.
+  del 1% (`scripts/10_top1.py`), como escenario alto: es un dato del 0,01% y de otros países.
 
 ### Sinceramiento fiscal 2016 (Ley 27.260)
 
@@ -360,9 +360,10 @@ README.
   años después, y la Ganancias que paga subió 60% entre 2015 y 2021. Antes de las reformas, los
   activos de argentinos en el exterior equivalían al 36,5% del PBI (dato de Alstadsæter, Johannesen
   y Zucman, 2018).
-- **Cómo se usó.** Sólo en el texto del informe (sección 4), como evidencia argentina de que la
-  cima declaraba bastante menos de lo que tenía. No fija ningún escenario: mide patrimonio y no
-  ingreso, y describe la situación previa a 2016.
+- **Cómo se usó.** Sólo en el texto del informe (sección 4) y en la metodología, como evidencia
+  argentina de que la cima declaraba bastante menos de lo que tenía y de que los escenarios de 5% y
+  10% de la medida de control probablemente quedan cortos. No fija ningún escenario: mide
+  patrimonio y no ingreso, y describe la situación previa a 2016.
 
 ### Revenue Statistics in Latin America and the Caribbean (OCDE)
 
